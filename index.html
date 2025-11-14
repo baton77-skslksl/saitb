@@ -1,1 +1,238 @@
-
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Популярные шрифты</title>
+    <style>
+        /* Общие стили */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Шапка */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+        
+        /* Основной контент */
+        main {
+            padding: 3rem 0;
+        }
+        
+        .intro {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .intro h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+        
+        .intro p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+        
+        /* Сетка шрифтов */
+        .fonts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+        
+        .font-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .font-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .font-image {
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .font-content {
+            padding: 1.5rem;
+        }
+        
+        .font-name {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #2c3e50;
+        }
+        
+        .font-description {
+            margin-bottom: 1rem;
+            color: #666;
+        }
+        
+        .font-example {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            padding: 1rem;
+            background-color: #f5f5f5;
+            border-radius: 4px;
+            text-align: center;
+        }
+        
+        .font-info {
+            font-size: 0.9rem;
+            color: #777;
+        }
+        
+        /* Подвал */
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .fonts-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .font-example {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Популярные шрифты</h1>
+            <p>Изучите самые востребованные шрифты в веб-дизайне</p>
+        </div>
+    </header>
+    
+    <main>
+        <div class="container">
+            <section class="intro">
+                <h2>Шесть самых популярных шрифтов</h2>
+                <p>Выбор правильного шрифта может значительно повлиять на восприятие вашего контента. Здесь представлены шесть самых популярных шрифтов, которые широко используются в веб-дизайне и полиграфии.</p>
+            </section>
+            
+            <section class="fonts-grid">
+                <!-- Шрифт 1 -->
+                <div class="font-card">
+                    <div class="font-image" style="background-color: #3498db;"></div>
+                    <div class="font-content">
+                        <h3 class="font-name">Helvetica</h3>
+                        <p class="font-description">Швейцарский шрифт без засечек, созданный в 1957 году. Один из самых популярных шрифтов в мире благодаря своей нейтральности и универсальности.</p>
+                        <div class="font-example" style="font-family: Arial, sans-serif;">Пример текста на Helvetica</div>
+                        <p class="font-info">Год создания: 1957 | Создатель: Макс Мидингер</p>
+                    </div>
+                </div>
+                
+                <!-- Шрифт 2 -->
+                <div class="font-card">
+                    <div class="font-image" style="background-color: #e74c3c;"></div>
+                    <div class="font-content">
+                        <h3 class="font-name">Times New Roman</h3>
+                        <p class="font-description">Классический шрифт с засечками, разработанный для газеты Times в 1932 году. Широко используется в печатных изданиях и официальных документах.</p>
+                        <div class="font-example" style="font-family: 'Times New Roman', serif;">Пример текста на Times New Roman</div>
+                        <p class="font-info">Год создания: 1932 | Создатель: Стэнли Морисон</p>
+                    </div>
+                </div>
+                
+                <!-- Шрифт 3 -->
+                <div class="font-card">
+                    <div class="font-image" style="background-color: #2ecc71;"></div>
+                    <div class="font-content">
+                        <h3 class="font-name">Arial</h3>
+                        <p class="font-description">Шрифт без засечек, созданный в 1982 году как альтернатива Helvetica. Один из самых распространенных шрифтов в операционных системах Windows.</p>
+                        <div class="font-example" style="font-family: Arial, sans-serif;">Пример текста на Arial</div>
+                        <p class="font-info">Год создания: 1982 | Создатель: Робин Николас и Патриция Сондерс</p>
+                    </div>
+                </div>
+                
+                <!-- Шрифт 4 -->
+                <div class="font-card">
+                    <div class="font-image" style="background-color: #f39c12;"></div>
+                    <div class="font-content">
+                        <h3 class="font-name">Georgia</h3>
+                        <p class="font-description">Элегантный шрифт с засечками, разработанный специально для экранов компьютеров. Отличается высокой читаемостью даже при маленьких размерах.</p>
+                        <div class="font-example" style="font-family: Georgia, serif;">Пример текста на Georgia</div>
+                        <p class="font-info">Год создания: 1993 | Создатель: Мэтью Картер</p>
+                    </div>
+                </div>
+                
+                <!-- Шрифт 5 -->
+                <div class="font-card">
+                    <div class="font-image" style="background-color: #9b59b6;"></div>
+                    <div class="font-content">
+                        <h3 class="font-name">Verdana</h3>
+                        <p class="font-description">Шрифт без засечек, созданный для Microsoft в 1996 году. Отличается широкими символами и большими межбуквенными промежутками для лучшей читаемости на экранах.</p>
+                        <div class="font-example" style="font-family: Verdana, sans-serif;">Пример текста на Verdana</div>
+                        <p class="font-info">Год создания: 1996 | Создатель: Мэтью Картер</p>
+                    </div>
+                </div>
+                
+                <!-- Шрифт 6 -->
+                <div class="font-card">
+                    <div class="font-image" style="background-color: #1abc9c;"></div>
+                    <div class="font-content">
+                        <h3 class="font-name">Roboto</h3>
+                        <p class="font-description">Современный шрифт без засечек, разработанный Google в 2011 году. Является системным шрифтом для Android и многих продуктов Google.</p>
+                        <div class="font-example" style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Пример текста на Roboto</div>
+                        <p class="font-info">Год создания: 2011 | Создатель: Кристиан Робертсон</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>© 2023 Сайт о популярных шрифтах | Информация для веб-дизайнеров и типографов</p>
+        </div>
+    </footer>
+</body>
+</html>
